@@ -2,7 +2,7 @@
 
 **📍 Copenhagen | 🤖 Agentic engineering | 🔌 MCP | 🧠 Language modelling | 🎓 Dev team training**
 
-Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.tech): a whole team's agents get shared, controlled access to the company's tools and data.
+Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.tech).
 
 [![Oldtidskort: thousands of burial mounds and runestones on a map of Jutland](https://raw.githubusercontent.com/kasperjunge/oldtidskort/main/web/public/og.jpg)](https://kasperjunge.github.io/oldtidskort/)
 
@@ -18,34 +18,34 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 
 ## Projects
 
-### Danish History & Open Data
+### History
 
 <a href="https://github.com/kasperjunge/danish-building-years"><img src="https://raw.githubusercontent.com/kasperjunge/danish-building-years/main/docs/assets/helsingor-building-years.gif" alt="Helsingør's buildings appearing by construction year" width="420" align="right" /></a>
 
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - interactive map of Denmark's ancient monuments
 - 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - historical maps of building ages in Danish towns
-- 🤔 **[hvadvilduhelst](https://github.com/kasperjunge/hvadvilduhelst)** - a Danish "would you rather" dataset
 
 <br clear="right" />
 
 ### Danish Language AI
 
 - 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model trained only on 1700s and 1800s Danish
-- 🗣️ **[local-realtime-speech-bot](https://github.com/kasperjunge/local-realtime-speech-bot)** - real-time Danish voice chat with a local LLM
-- 🏫 **[skolegpt-instruct-dataset](https://github.com/kasperjunge/skolegpt-instruct-dataset)** - synthetic Danish instruction data for SkoleGPT
 - 🔤 **[danish-bert-embeddings](https://github.com/kasperjunge/danish-bert-embeddings)** - Danish word embeddings with BERT
 
-### Agents & LLM Tooling
+### Datasets
+
+- 🏫 **[skolegpt-instruct-dataset](https://github.com/kasperjunge/skolegpt-instruct-dataset)** - synthetic Danish instruction data for SkoleGPT
+- 🤔 **[hvadvilduhelst](https://github.com/kasperjunge/hvadvilduhelst)** - a Danish "would you rather" dataset
+
+### Agents
 
 - 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - multiplayer agent access for teams, self-hosted (built with the computerlove.tech team)
 - 🧠 **[skills](https://github.com/kasperjunge/skills)** - my agent skill library
-- 🛒 **[kasperjunge-marketplace](https://github.com/kasperjunge/kasperjunge-marketplace)** - my Claude Code plugins in one marketplace
-- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - a whole code project as one prompt
+
+### Pre-Agent LLM Tooling
+
+- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your whole code project, file tree and all, on the clipboard and ready for an LLM (`pip install copcon`)
 - 🦜 **[toucans](https://github.com/kasperjunge/toucans)** - prompt templating and versioning with Jinja2 and LiteLLM
-
-### Vibe Coding
-
-- 🔥 **[vibe-coding.dk](https://github.com/kasperjunge/vibe-coding.dk)** - community resources for Danish vibe coders
 
 ### Open Business
 
