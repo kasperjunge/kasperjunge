@@ -1,10 +1,10 @@
 # Hi, I'm Kasper 👋
 
-📍 Copenhagen | 🤝 Taking AI agents from single player to multiplayer at [computerlove.tech](https://computerlove.tech) | 📜 Language models for historical Danish
+📍 Copenhagen | 🤝 Taking AI agents from single player to multiplayer at [computerlove.tech](https://computerlove.tech) | 🧠 Language modelling | 📜 Data science on history
 
 At [computerlove.tech](https://computerlove.tech) we want to enable knowledge workers to securely delegate work to AI agents. Today most people use agents single player, one person with one agent and a pile of personal setup, while the real work happens in teams. So we build [Umbod](https://umbod.ai), which gives a whole team's agents shared, controlled access to the company's tools and data, and we have taught around 600 developers to lead agents instead of doing every step by hand.
 
-On the side I train language models on historical Danish and build maps and tools on open data, because centuries of old newspapers, burial mounds and place names get a lot more interesting with a language model next to them.
+Outside of agents I'm into language modelling in general, from Danish datasets and evals to training models from scratch, and into data science applied to history. Centuries of old newspapers, burial mounds, building records and place names are a great dataset, and [gammeldansk](https://github.com/kasperjunge/gammeldansk) is where the two meet: a language model trained on historical Danish.
 
 [![Oldtidskort: thousands of burial mounds and runestones on a map of Jutland](https://raw.githubusercontent.com/kasperjunge/oldtidskort/main/web/og.jpg)](https://kasperjunge.github.io/oldtidskort/)
 
