@@ -28,8 +28,6 @@ Outside of agents I'm into language modelling in general, from Danish datasets a
 
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - interactive map of Denmark's ancient monuments
 - 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - historical maps of building ages in Danish towns
-- 🪒 **[skrab](https://github.com/kasperjunge/skrab)** - CLI and package for scraping Danish data
-- 🏠 **[boligmarkedet](https://github.com/kasperjunge/boligmarkedet)** - scraper for the Danish housing market
 - 🤔 **[hvadvilduhelst](https://github.com/kasperjunge/hvadvilduhelst)** - a Danish "would you rather" dataset
 
 <br clear="right" />
@@ -39,8 +37,6 @@ Outside of agents I'm into language modelling in general, from Danish datasets a
 - 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - open language model for historical Danish
 - 🗣️ **[local-realtime-speech-bot](https://github.com/kasperjunge/local-realtime-speech-bot)** - real-time Danish voice chat with a local LLM
 - 🏫 **[skolegpt-instruct-dataset](https://github.com/kasperjunge/skolegpt-instruct-dataset)** - synthetic Danish instruction data for SkoleGPT
-- 📏 **[danish-evals](https://github.com/kasperjunge/danish-evals)** - Danish evaluation datasets for generative language models
-- 🫠 **[meltingface-python](https://github.com/kasperjunge/meltingface-python)** - Python SDK for meltingface.eu
 - 🔤 **[danish-bert-embeddings](https://github.com/kasperjunge/danish-bert-embeddings)** - Danish word embeddings with BERT
 
 ### Agents & LLM Tooling
@@ -50,8 +46,6 @@ Outside of agents I'm into language modelling in general, from Danish datasets a
 - 🛒 **[kasperjunge-marketplace](https://github.com/kasperjunge/kasperjunge-marketplace)** - my Claude Code plugins in one marketplace
 - 📋 **[copcon](https://github.com/kasperjunge/copcon)** - a whole code project as one prompt
 - 🦜 **[toucans](https://github.com/kasperjunge/toucans)** - prompt templating and versioning with Jinja2 and LiteLLM
-- 📄 **[papersome](https://github.com/kasperjunge/papersome)** - summarize papers and save your brain for the good parts
-- 📚 **[LLM-Guide](https://github.com/kasperjunge/LLM-Guide)** - resources for training, hosting and building with large language models
 
 ### Vibe Coding
 
@@ -61,7 +55,7 @@ Outside of agents I'm into language modelling in general, from Danish datasets a
 
 ### Open Business
 
-- 🤝 **[contracts](https://github.com/kasperjunge/contracts)** - open contract templates for outcome-based consulting (in Danish)
+- 🤝 **[contracts](https://github.com/kasperjunge/contracts)** - open contract templates for outcome-based consulting, in Danish (in the making)
 
 <details>
 <summary><b>Legacy work</b></summary>
