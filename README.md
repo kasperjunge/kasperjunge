@@ -50,8 +50,6 @@ Outside of agents I'm into language modelling in general, from Danish datasets a
 ### Vibe Coding
 
 - 🔥 **[vibe-coding.dk](https://github.com/kasperjunge/vibe-coding.dk)** - community resources for Danish vibe coders
-- ⏱️ **[30-minute-vibe-coding-challenge](https://github.com/kasperjunge/30-minute-vibe-coding-challenge)** - how much can you build in 30 minutes?
-- 🧱 **[fastapi-react-vibe-coding-template](https://github.com/kasperjunge/fastapi-react-vibe-coding-template)** - a FastAPI and React starter made for building with agents
 
 ### Open Business
 
@@ -60,6 +58,8 @@ Outside of agents I'm into language modelling in general, from Danish datasets a
 <details>
 <summary><b>Legacy work</b></summary>
 
+- ⏱️ **[30-minute-vibe-coding-challenge](https://github.com/kasperjunge/30-minute-vibe-coding-challenge)** - how much can you build in 30 minutes?
+- 🧱 **[fastapi-react-vibe-coding-template](https://github.com/kasperjunge/fastapi-react-vibe-coding-template)** - a FastAPI and React starter made for building with agents
 - 🧰 **[agent-resources-legacy](https://github.com/kasperjunge/agent-resources-legacy)** - my first Claude Code skills, commands and subagents, now replaced by [skills](https://github.com/kasperjunge/skills)
 - 🔁 **[convert-danish-bert-to-pytorch](https://github.com/kasperjunge/convert-danish-bert-to-pytorch)** - convert BotXO's Danish BERT to PyTorch
 - 💿 **[Deep-Learning-Vinyl-Records](https://github.com/kasperjunge/Deep-Learning-Vinyl-Records)** - guess a record's genre from its album cover (DTU course project)
