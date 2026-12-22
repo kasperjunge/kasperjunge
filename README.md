@@ -6,20 +6,20 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 
 ## Start Here
 
-- 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access and collaboration on your own infrastructure: connect internal APIs and MCP servers once, control which groups can use which tools, and let every team pick its own agent ([umbod.ai](https://umbod.ai))
-- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - an experiment with a language model trained only on Danish from the 1700s and 1800s
-- 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map: 100,000+ burial mounds, runestones, churches and dated place names, all from open data
-- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your whole code project, file tree and all, on the clipboard and ready for an LLM (`pip install copcon`)
-- 🧠 **[skills](https://github.com/kasperjunge/skills)** - agent skills that give your agent a proven way of thinking, like Jobs To Be Done or the Theory of Constraints (`npx skills add kasperjunge/skills`)
-- 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - watch a Danish town grow, building by building, from BBR and OpenStreetMap
-- 🎧 **[macscribe](https://kasperjunge.github.io/macscribe/)** - transcribe podcasts and YouTube videos with Whisper on your Mac (`pip install macscribe`)
+- 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access for teams, self-hosted
+- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model that only knows 1700s Danish
+- 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map
+- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your codebase as one prompt
+- 🧠 **[skills](https://github.com/kasperjunge/skills)** - proven ways of thinking for your agent
+- 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - watch a Danish town grow
+- 🎧 **[macscribe](https://kasperjunge.github.io/macscribe/)** - Whisper transcription on your Mac
 
 ## Projects
 
 ### History
 
-- 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - interactive map of Denmark's ancient monuments
-- 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - historical maps of building ages in Danish towns
+- 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map
+- 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - watch a Danish town grow
 
 <p>
   <a href="https://kasperjunge.github.io/oldtidskort/"><img src="https://raw.githubusercontent.com/kasperjunge/oldtidskort/main/web/public/og.jpg" alt="Oldtidskort: burial mounds and runestones on a map of Jutland" height="200" /></a>
@@ -28,38 +28,38 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 
 ### Danish Language AI
 
-- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model trained only on 1700s and 1800s Danish
+- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model that only knows 1700s Danish
 - 🔤 **[danish-bert-embeddings](https://github.com/kasperjunge/danish-bert-embeddings)** - Danish word embeddings with BERT
 
 ### Datasets
 
-- 🏫 **[skolegpt-instruct-dataset](https://github.com/kasperjunge/skolegpt-instruct-dataset)** - synthetic Danish instruction data for SkoleGPT
-- 🤔 **[hvadvilduhelst](https://github.com/kasperjunge/hvadvilduhelst)** - a Danish "would you rather" dataset
+- 🏫 **[skolegpt-instruct-dataset](https://github.com/kasperjunge/skolegpt-instruct-dataset)** - synthetic Danish instruction data
+- 🤔 **[hvadvilduhelst](https://github.com/kasperjunge/hvadvilduhelst)** - Danish "would you rather" questions
 
 ### Agents
 
-- 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - multiplayer agent access for teams, self-hosted (built with the computerlove.tech team)
+- 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access for teams, self-hosted
 - 🧠 **[skills](https://github.com/kasperjunge/skills)** - my agent skill library
 
 ### Pre-Agent LLM Tooling
 
-- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your whole code project, file tree and all, on the clipboard and ready for an LLM (`pip install copcon`)
-- 🦜 **[toucans](https://github.com/kasperjunge/toucans)** - prompt templating and versioning with Jinja2 and LiteLLM
+- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your codebase as one prompt
+- 🦜 **[toucans](https://github.com/kasperjunge/toucans)** - prompt templates and versioning
 
 ### Open Business
 
-- 🤝 **[contracts](https://github.com/kasperjunge/contracts)** - open contract templates for outcome-based consulting, in Danish (in the making)
+- 🤝 **[contracts](https://github.com/kasperjunge/contracts)** - open consulting contracts, in Danish
 
 <details>
 <summary><b>Legacy work</b></summary>
 
 - ⏱️ **[30-minute-vibe-coding-challenge](https://github.com/kasperjunge/30-minute-vibe-coding-challenge)** - how much can you build in 30 minutes?
-- 🧱 **[fastapi-react-vibe-coding-template](https://github.com/kasperjunge/fastapi-react-vibe-coding-template)** - a FastAPI and React starter made for building with agents
-- 🧰 **[agent-resources-legacy](https://github.com/kasperjunge/agent-resources-legacy)** - my first Claude Code skills, commands and subagents, now replaced by [skills](https://github.com/kasperjunge/skills)
-- 🔁 **[convert-danish-bert-to-pytorch](https://github.com/kasperjunge/convert-danish-bert-to-pytorch)** - convert BotXO's Danish BERT to PyTorch
-- 💿 **[Deep-Learning-Vinyl-Records](https://github.com/kasperjunge/Deep-Learning-Vinyl-Records)** - guess a record's genre from its album cover (DTU course project)
-- 🎵 **[DiscogsScraper](https://github.com/kasperjunge/DiscogsScraper)** - the C# scraper that collected the album covers
-- 🧲 **[DSP-ATMega2560](https://github.com/kasperjunge/DSP-ATMega2560)** - signal processing for a homemade metal detector
+- 🧱 **[fastapi-react-vibe-coding-template](https://github.com/kasperjunge/fastapi-react-vibe-coding-template)** - FastAPI and React starter for agents
+- 🧰 **[agent-resources-legacy](https://github.com/kasperjunge/agent-resources-legacy)** - my first Claude Code setup
+- 🔁 **[convert-danish-bert-to-pytorch](https://github.com/kasperjunge/convert-danish-bert-to-pytorch)** - Danish BERT to PyTorch
+- 💿 **[Deep-Learning-Vinyl-Records](https://github.com/kasperjunge/Deep-Learning-Vinyl-Records)** - album cover genre classifier
+- 🎵 **[DiscogsScraper](https://github.com/kasperjunge/DiscogsScraper)** - album cover scraper in C#
+- 🧲 **[DSP-ATMega2560](https://github.com/kasperjunge/DSP-ATMega2560)** - homemade metal detector DSP
 - ➕ **[adding-two-integers-with-overkill-neural-network](https://github.com/kasperjunge/adding-two-integers-with-overkill-neural-network)** - exactly what it says
 
 </details>
