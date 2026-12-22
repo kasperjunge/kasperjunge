@@ -75,6 +75,11 @@ At work I help people securely hand real work to AI agents. In my spare time I p
 ## Latest From kasperjunge.com
 
 <!-- BLOG-POST-LIST:START -->
+- [European Arrogance](https://kasperjunge.com/blog/european-arrogance/)
+- [Capitalism Gone Wrong](https://kasperjunge.com/blog/capitalism-gone-wrong/)
+- [We Don’t Have to Be This Bad at Improving Society](https://kasperjunge.com/blog/we-dont-have-to-be-this-bad-at-improving-society/)
+- [We want to enable knowledge workers to securely delegate work to AI agents](https://kasperjunge.com/blog/computerlove-vision/)
+- [Everyone got excited they can suddenly code, and completely missed the point](https://kasperjunge.com/blog/should-pms-code-with-agents/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Connect
