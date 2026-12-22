@@ -17,7 +17,7 @@ At work I help people securely hand real work to AI agents. In my spare time I p
 
 ## Currently Building
 
-- 📜 **gammeldansk** - an open language model for historical Danish, trained on centuries of Danish newspapers and books. The repo goes public when the first model is ready.
+- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - an open language model for historical Danish, trained on centuries of Danish newspapers and books, built in the open along with its corpus pipeline
 
 ## Projects
 
@@ -35,6 +35,7 @@ At work I help people securely hand real work to AI agents. In my spare time I p
 
 ### Danish Language AI
 
+- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - open language model for historical Danish
 - 🗣️ **[local-realtime-speech-bot](https://github.com/kasperjunge/local-realtime-speech-bot)** - real-time Danish voice chat with a local LLM
 - 🏫 **[skolegpt-instruct-dataset](https://github.com/kasperjunge/skolegpt-instruct-dataset)** - synthetic Danish instruction data for SkoleGPT
 - 📏 **[danish-evals](https://github.com/kasperjunge/danish-evals)** - Danish evaluation datasets for generative language models
