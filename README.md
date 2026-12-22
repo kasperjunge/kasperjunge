@@ -1,23 +1,22 @@
 # Hi, I'm Kasper 👋
 
-📍 Copenhagen | 🤖 Building with AI agents at [computerlove.tech](https://computerlove.tech) | 🏺 Danish history nerd
+📍 Copenhagen | 🤝 Taking AI agents from single player to multiplayer at [computerlove.tech](https://computerlove.tech) | 📜 Language models for historical Danish
 
-At work I help people securely hand real work to AI agents. In my spare time I point the same tools at Danish history and open data, because old maps, old newspapers and old words get a lot more fun with a language model next to them.
+At [computerlove.tech](https://computerlove.tech) we want to enable knowledge workers to securely delegate work to AI agents. Today most people use agents single player, one person with one agent and a pile of personal setup, while the real work happens in teams. So we build [Umbod](https://umbod.ai), which gives a whole team's agents shared, controlled access to the company's tools and data, and we have taught around 600 developers to lead agents instead of doing every step by hand.
+
+On the side I train language models on historical Danish and build maps and tools on open data, because centuries of old newspapers, burial mounds and place names get a lot more interesting with a language model next to them.
 
 [![Oldtidskort: thousands of burial mounds and runestones on a map of Jutland](https://raw.githubusercontent.com/kasperjunge/oldtidskort/main/web/og.jpg)](https://kasperjunge.github.io/oldtidskort/)
 
 ## Start Here
 
+- 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access and collaboration on your own infrastructure: connect internal APIs and MCP servers once, control which groups can use which tools, and let every team pick its own agent ([umbod.ai](https://umbod.ai))
+- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - an open language model for historical Danish, trained on centuries of Danish newspapers and books
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map: 100,000+ burial mounds, runestones, churches and dated place names, all from open data
 - 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your whole code project, file tree and all, on the clipboard and ready for an LLM (`pip install copcon`)
 - 🧠 **[skills](https://github.com/kasperjunge/skills)** - agent skills that give your agent a proven way of thinking, like Jobs To Be Done or the Theory of Constraints (`npx skills add kasperjunge/skills`)
 - 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - watch a Danish town grow, building by building, from BBR and OpenStreetMap
 - 🎧 **[macscribe](https://kasperjunge.github.io/macscribe/)** - transcribe podcasts and YouTube videos with Whisper on your Mac (`pip install macscribe`)
-- 🗣️ **[local-realtime-speech-bot](https://github.com/kasperjunge/local-realtime-speech-bot)** - talk Danish with an LLM through your microphone, with everything running on your own hardware
-
-## Currently Building
-
-- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - an open language model for historical Danish, trained on centuries of Danish newspapers and books, built in the open along with its corpus pipeline
 
 ## Projects
 
@@ -44,6 +43,7 @@ At work I help people securely hand real work to AI agents. In my spare time I p
 
 ### Agents & LLM Tooling
 
+- 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - multiplayer agent access for teams, self-hosted (built with the computerlove.tech team)
 - 🧠 **[skills](https://github.com/kasperjunge/skills)** - my agent skill library
 - 🛒 **[kasperjunge-marketplace](https://github.com/kasperjunge/kasperjunge-marketplace)** - my Claude Code plugins in one marketplace
 - 📋 **[copcon](https://github.com/kasperjunge/copcon)** - a whole code project as one prompt
