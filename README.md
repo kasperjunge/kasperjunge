@@ -1,14 +1,10 @@
 # Hi, I'm Kasper 👋
 
-📍 Copenhagen | 🤝 Taking AI agents from single player to multiplayer at [computerlove.tech](https://computerlove.tech) | 🧠 Language modelling | 📜 Data science on history
+**📍 Copenhagen | 🤖 Agentic engineering | 🔌 MCP | 🧠 Language modelling | 🎓 Dev team training**
 
-At [computerlove.tech](https://computerlove.tech) we want to enable knowledge workers to securely delegate work to AI agents. Agents make independent work cheap, and today most people use them single player, one person with one agent and a pile of private setup. The hard part is making all that independent work add up. Every delegation creates an integration obligation, and the faster everyone moves on their own, the longer a mistaken assumption can survive before the people who depend on it find out.
+Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.tech): a whole team's agents get shared, controlled access to the company's tools and data.
 
-That is what taking agents from single player to multiplayer means to me: shared context, shared tools and teams that keep talking to each other, not only to their agents. We build [Umbod](https://umbod.ai) for the infrastructure side, giving a whole team's agents shared, controlled access to the company's tools and data. On the people side we have taught around 600 developers to lead agents instead of doing every step by hand, and now we teach teams to work with them together.
-
-Outside of agents I'm into language modelling in general, from Danish datasets and evals to training models from scratch, and into data science applied to history. Centuries of old newspapers, burial mounds, building records and place names are a great dataset, and [gammeldansk](https://github.com/kasperjunge/gammeldansk) is where the two meet: a language model trained on historical Danish.
-
-[![Oldtidskort: thousands of burial mounds and runestones on a map of Jutland](https://raw.githubusercontent.com/kasperjunge/oldtidskort/main/web/og.jpg)](https://kasperjunge.github.io/oldtidskort/)
+[![Oldtidskort: thousands of burial mounds and runestones on a map of Jutland](https://raw.githubusercontent.com/kasperjunge/oldtidskort/main/web/public/og.jpg)](https://kasperjunge.github.io/oldtidskort/)
 
 ## Start Here
 
