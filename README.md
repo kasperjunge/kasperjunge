@@ -4,8 +4,6 @@
 
 Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.tech).
 
-[![Oldtidskort: thousands of burial mounds and runestones on a map of Jutland](https://raw.githubusercontent.com/kasperjunge/oldtidskort/main/web/public/og.jpg)](https://kasperjunge.github.io/oldtidskort/)
-
 ## Start Here
 
 - 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access and collaboration on your own infrastructure: connect internal APIs and MCP servers once, control which groups can use which tools, and let every team pick its own agent ([umbod.ai](https://umbod.ai))
@@ -20,12 +18,13 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 
 ### History
 
-<a href="https://github.com/kasperjunge/danish-building-years"><img src="https://raw.githubusercontent.com/kasperjunge/danish-building-years/main/docs/assets/helsingor-building-years.gif" alt="Helsingør's buildings appearing by construction year" width="420" align="right" /></a>
-
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - interactive map of Denmark's ancient monuments
 - 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - historical maps of building ages in Danish towns
 
-<br clear="right" />
+<p>
+  <a href="https://kasperjunge.github.io/oldtidskort/"><img src="https://raw.githubusercontent.com/kasperjunge/oldtidskort/main/web/public/og.jpg" alt="Oldtidskort: burial mounds and runestones on a map of Jutland" height="200" /></a>
+  <a href="https://github.com/kasperjunge/danish-building-years"><img src="https://raw.githubusercontent.com/kasperjunge/danish-building-years/main/docs/assets/helsingor-building-years.gif" alt="Helsingør's buildings appearing by construction year" height="200" /></a>
+</p>
 
 ### Danish Language AI
 
