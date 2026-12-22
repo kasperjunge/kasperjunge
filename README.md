@@ -13,7 +13,7 @@ Outside of agents I'm into language modelling in general, from Danish datasets a
 ## Start Here
 
 - 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access and collaboration on your own infrastructure: connect internal APIs and MCP servers once, control which groups can use which tools, and let every team pick its own agent ([umbod.ai](https://umbod.ai))
-- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - an open language model for historical Danish, trained on centuries of Danish newspapers and books
+- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - an experiment with a language model trained only on Danish from the 1700s and 1800s
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map: 100,000+ burial mounds, runestones, churches and dated place names, all from open data
 - 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your whole code project, file tree and all, on the clipboard and ready for an LLM (`pip install copcon`)
 - 🧠 **[skills](https://github.com/kasperjunge/skills)** - agent skills that give your agent a proven way of thinking, like Jobs To Be Done or the Theory of Constraints (`npx skills add kasperjunge/skills`)
@@ -34,7 +34,7 @@ Outside of agents I'm into language modelling in general, from Danish datasets a
 
 ### Danish Language AI
 
-- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - open language model for historical Danish
+- 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model trained only on 1700s and 1800s Danish
 - 🗣️ **[local-realtime-speech-bot](https://github.com/kasperjunge/local-realtime-speech-bot)** - real-time Danish voice chat with a local LLM
 - 🏫 **[skolegpt-instruct-dataset](https://github.com/kasperjunge/skolegpt-instruct-dataset)** - synthetic Danish instruction data for SkoleGPT
 - 🔤 **[danish-bert-embeddings](https://github.com/kasperjunge/danish-bert-embeddings)** - Danish word embeddings with BERT
