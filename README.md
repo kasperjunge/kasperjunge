@@ -7,6 +7,7 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 ## Start Here
 
 - 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access for teams, self-hosted
+- 📚 **[codebooks](https://github.com/kasperjunge/codebooks)** - discover the categories that fit your unstructured text
 - 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model that only knows 1700s Danish
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map
 - 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your codebase as one prompt
@@ -39,6 +40,7 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 ### Agents
 
 - 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access for teams, self-hosted
+- 📚 **[codebooks](https://github.com/kasperjunge/codebooks)** - discover the categories that fit your unstructured text
 - 🧠 **[skills](https://github.com/kasperjunge/skills)** - my agent skill library
 
 ### Pre-Agent LLM Tooling
