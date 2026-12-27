@@ -9,6 +9,7 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 - 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access for teams, self-hosted
 - 📚 **[codebooks](https://github.com/kasperjunge/codebooks)** - discover the categories that fit your unstructured text
 - 🇩🇰 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model that only knows 1700s Danish
+- 🩸 **[bloodGPT](https://github.com/kasperjunge/bloodgpt)** - the smallest complete GPT you can train in Blood
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map
 - 📋 **[copcon](https://github.com/kasperjunge/copcon)** - vintage AI coding tool from the pre-agent era that packs your whole codebase into one prompt
 - 📜 **[skills](https://github.com/kasperjunge/skills)** - proven ways of thinking for your agent
