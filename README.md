@@ -10,7 +10,7 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 - 📚 **[codebooks](https://github.com/kasperjunge/codebooks)** - discover the categories that fit your unstructured text
 - 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model that only knows 1700s Danish
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map
-- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - vintage AI coding tool for the pre-agent era — your whole codebase in one prompt
+- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - vintage AI coding tool from the pre-agent era that packs your whole codebase into one prompt
 - 📜 **[skills](https://github.com/kasperjunge/skills)** - proven ways of thinking for your agent
 - 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - watch a Danish town grow
 
@@ -44,8 +44,8 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 
 ### Pre-Agent LLM Tooling
 
-- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - vintage AI coding tool for the pre-agent era — your whole codebase in one prompt
-- 🦜 **[toucans](https://github.com/kasperjunge/toucans)** - vintage LLM library — think Hugging Face for prompts
+- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - vintage AI coding tool from the pre-agent era that packs your whole codebase into one prompt
+- 🦜 **[toucans](https://github.com/kasperjunge/toucans)** - vintage LLM library, like Hugging Face for prompts
 
 ### Open Business
 
