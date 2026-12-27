@@ -45,7 +45,7 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 ### Pre-Agent LLM Tooling
 
 - 📋 **[copcon](https://github.com/kasperjunge/copcon)** - vintage AI coding tool for the pre-agent era — your whole codebase in one prompt
-- 🦜 **[toucans](https://github.com/kasperjunge/toucans)** - prompt templates and versioning
+- 🦜 **[toucans](https://github.com/kasperjunge/toucans)** - vintage LLM library — think Hugging Face for prompts
 
 ### Open Business
 
