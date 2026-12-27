@@ -10,10 +10,9 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 - 📚 **[codebooks](https://github.com/kasperjunge/codebooks)** - discover the categories that fit your unstructured text
 - 📜 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model that only knows 1700s Danish
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map
-- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your codebase as one prompt
-- 🧠 **[skills](https://github.com/kasperjunge/skills)** - proven ways of thinking for your agent
+- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - vintage AI coding tool for the pre-agent era — your whole codebase in one prompt
+- 📜 **[skills](https://github.com/kasperjunge/skills)** - proven ways of thinking for your agent
 - 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - watch a Danish town grow
-- 🎧 **[macscribe](https://kasperjunge.github.io/macscribe/)** - Whisper transcription on your Mac
 
 ## Projects
 
@@ -41,11 +40,11 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 
 - 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access for teams, self-hosted
 - 📚 **[codebooks](https://github.com/kasperjunge/codebooks)** - discover the categories that fit your unstructured text
-- 🧠 **[skills](https://github.com/kasperjunge/skills)** - my agent skill library
+- 📜 **[skills](https://github.com/kasperjunge/skills)** - my agent skill library
 
 ### Pre-Agent LLM Tooling
 
-- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - your codebase as one prompt
+- 📋 **[copcon](https://github.com/kasperjunge/copcon)** - vintage AI coding tool for the pre-agent era — your whole codebase in one prompt
 - 🦜 **[toucans](https://github.com/kasperjunge/toucans)** - prompt templates and versioning
 
 ### Open Business
@@ -65,16 +64,6 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 - ➕ **[adding-two-integers-with-overkill-neural-network](https://github.com/kasperjunge/adding-two-integers-with-overkill-neural-network)** - exactly what it says
 
 </details>
-
-## Latest From kasperjunge.com
-
-<!-- BLOG-POST-LIST:START -->
-- [European Arrogance](https://kasperjunge.com/blog/european-arrogance/)
-- [Capitalism Gone Wrong](https://kasperjunge.com/blog/capitalism-gone-wrong/)
-- [We Don’t Have to Be This Bad at Improving Society](https://kasperjunge.com/blog/we-dont-have-to-be-this-bad-at-improving-society/)
-- [We want to enable knowledge workers to securely delegate work to AI agents](https://kasperjunge.com/blog/computerlove-vision/)
-- [Everyone got excited they can suddenly code, and completely missed the point](https://kasperjunge.com/blog/should-pms-code-with-agents/)
-<!-- BLOG-POST-LIST:END -->
 
 ## Connect
 
