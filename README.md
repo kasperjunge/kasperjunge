@@ -12,7 +12,7 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 - 🩸 **[bloodGPT](https://github.com/kasperjunge/bloodgpt)** - the smallest complete GPT you can train in Blood
 - 📉 **[Sample Efficiency](https://github.com/kasperjunge/sample-efficiency)** - how can language models learn more from less experience?
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map
-- 🏺 **[FOF-annotering](https://github.com/kasperjunge/fof-annotering)** - a Danish codebook and tool for comparing annotations of archaeological records
+- 🏺 **[FOF-annotering](https://github.com/kasperjunge/fof-annotering)** - using language models to turn Denmark’s archaeological records into an open research dataset
 - 📋 **[copcon](https://github.com/kasperjunge/copcon)** - vintage AI coding tool from the pre-agent era that packs your whole codebase into one prompt
 - 📜 **[skills](https://github.com/kasperjunge/skills)** - proven ways of thinking for your agent
 - 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - watch a Danish town grow
@@ -22,7 +22,7 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 ### History
 
 - 🗺️ **[oldtidskort](https://kasperjunge.github.io/oldtidskort/)** - Denmark's prehistory on one map
-- 🏺 **[FOF-annotering](https://github.com/kasperjunge/fof-annotering)** - a Danish codebook and tool for comparing annotations of archaeological records
+- 🏺 **[FOF-annotering](https://github.com/kasperjunge/fof-annotering)** - using language models to turn Denmark’s archaeological records into an open research dataset
 - 🏘️ **[danish-building-years](https://github.com/kasperjunge/danish-building-years)** - watch a Danish town grow
 
 <p>
