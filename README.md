@@ -7,7 +7,7 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 ## Start Here
 
 - 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access for teams, self-hosted
-- 🔬 **[Researchbooks](https://github.com/kasperjunge/researchbooks)** - a tool for your agent to track its research
+- 🔬 **[Researchbooks](https://github.com/kasperjunge/researchbooks)** - A tool to help agents make novel discoveries through research.
 - 📚 **[codebooks](https://github.com/kasperjunge/codebooks)** - discover the categories that fit your unstructured text
 - 🇩🇰 **[gammeldansk](https://github.com/kasperjunge/gammeldansk)** - a language model that only knows 1700s Danish
 - 🩸 **[bloodGPT](https://github.com/kasperjunge/bloodgpt)** - the smallest complete GPT you can train in Blood
@@ -44,7 +44,7 @@ Building [Umbod](https://umbod.ai) at [computerlove.tech](https://computerlove.t
 ### Agents
 
 - 🤝 **[Umbod](https://github.com/computerlovetech/umbod)** - agent access for teams, self-hosted
-- 🔬 **[Researchbooks](https://github.com/kasperjunge/researchbooks)** - a tool for your agent to track its research
+- 🔬 **[Researchbooks](https://github.com/kasperjunge/researchbooks)** - A tool to help agents make novel discoveries through research.
 - 📚 **[codebooks](https://github.com/kasperjunge/codebooks)** - discover the categories that fit your unstructured text
 - 📜 **[skills](https://github.com/kasperjunge/skills)** - my agent skill library
 
